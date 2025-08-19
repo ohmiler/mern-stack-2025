@@ -11,6 +11,7 @@ const MONGO_URI = process.env.MONGO_URI
 
 app.use(express.json())
 app.use(cors())
+app.use(express.static('public'))
 
 // Routes
 app.use('/posts', postRoutes)
